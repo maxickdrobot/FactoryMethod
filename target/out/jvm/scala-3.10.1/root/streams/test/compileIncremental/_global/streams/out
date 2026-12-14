@@ -1,0 +1,5 @@
+[0m[[0m[0mdebug[0m] [0m[0m[root] [zinc] IncrementalCompile -----------[0m
+[0m[[0m[0mdebug[0m] [0m[0m[root] IncrementalCompile.incrementalCompile[0m
+[0m[[0m[0mdebug[0m] [0m[0m[root] [inv] Initial changes[0m
+[0m[[0m[0mdebug[0m] [0m[0m[inv]   full compilation[0m
+[0m[[0m[0mdebug[0m] [0m[0mwrote ${OUT}/jvm/scala-3.10.1/root/test-classes[0m

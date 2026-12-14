@@ -1,0 +1,11 @@
+dontinline,*.*_all_jmhStub
+dontinline,*.*_avgt_jmhStub
+dontinline,*.*_sample_jmhStub
+dontinline,*.*_ss_jmhStub
+dontinline,*.*_thrpt_jmhStub
+inline,adapter/AdapterBenchmark.benchmarkFunctional
+inline,adapter/AdapterBenchmark.benchmarkOOP
+inline,factorymethod/FactoryMethodBenchmark.benchmarkFunctional
+inline,factorymethod/FactoryMethodBenchmark.benchmarkOOP
+inline,strategy/PaymentStrategyBenchmark.benchmarkFunctional
+inline,strategy/PaymentStrategyBenchmark.benchmarkOOP

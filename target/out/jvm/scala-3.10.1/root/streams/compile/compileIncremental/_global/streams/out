@@ -1,0 +1,113 @@
+[0m[[0m[0mdebug[0m] [0m[0m[root] [zinc] IncrementalCompile -----------[0m
+[0m[[0m[0mdebug[0m] [0m[0m[root] IncrementalCompile.incrementalCompile[0m
+[0m[[0m[0mdebug[0m] [0m[0m[root] [inv] Initial changes[0m
+[0m[[0m[0mdebug[0m] [0m[0m[inv]   added sources:[0m
+[0m[[0m[0mdebug[0m] [0m[0m[inv]     ${BASE}/src/main/scala/Adapter/AdapterBenchmark.scala[0m
+[0m[[0m[0mdebug[0m] [0m[0m[inv]     ${BASE}/src/main/scala/Adapter/AdapterFunc.scala[0m
+[0m[[0m[0mdebug[0m] [0m[0m[inv]     ${BASE}/src/main/scala/Adapter/AdapterOOP.scala[0m
+[0m[[0m[0mdebug[0m] [0m[0m[inv]   modified sources:[0m
+[0m[[0m[0mdebug[0m] [0m[0m[inv]     ${BASE}/src/main/scala/PaymentStrategy/PaymentStrategyFunc.scala[0m
+[0m[[0m[0mdebug[0m] [0m[0m[inv]     ${BASE}/src/main/scala/PaymentStrategy/PaymentStrategyOOP.scala[0m
+[0m[[0m[0mdebug[0m] [0m[0m[inv]   removed products:[0m
+[0m[[0m[0mdebug[0m] [0m[0m[inv]     ${OUT}/jvm/scala-3.10.1/root/classes/factorymethod/Document.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m[inv]     ${OUT}/jvm/scala-3.10.1/root/classes/factorymethod/DocumentCreator.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m[inv]     ${OUT}/jvm/scala-3.10.1/root/classes/factorymethod/FactoryMethodBenchmark.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m[inv]     ${OUT}/jvm/scala-3.10.1/root/classes/factorymethod/FactoryMethodFunc$package$.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m[inv]     ${OUT}/jvm/scala-3.10.1/root/classes/factorymethod/FactoryMethodFunc$package.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m[inv]     ${OUT}/jvm/scala-3.10.1/root/classes/factorymethod/FactoryMethodOOP$package$.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m[inv]     ${OUT}/jvm/scala-3.10.1/root/classes/factorymethod/FactoryMethodOOP$package.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m[inv]     ${OUT}/jvm/scala-3.10.1/root/classes/factorymethod/PDFCreator.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m[inv]     ${OUT}/jvm/scala-3.10.1/root/classes/factorymethod/PDFDocument.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m[inv]     ${OUT}/jvm/scala-3.10.1/root/classes/factorymethod/WordCreator.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m[inv]     ${OUT}/jvm/scala-3.10.1/root/classes/factorymethod/WordDocument.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m[inv]     ${OUT}/jvm/scala-3.10.1/root/classes/factorymethod/factoryMethodFunctional.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m[inv]     ${OUT}/jvm/scala-3.10.1/root/classes/factorymethod/factoryMethodOOP.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m[inv]     ${OUT}/jvm/scala-3.10.1/root/classes/strategy/DeliveryCalculator.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m[inv]     ${OUT}/jvm/scala-3.10.1/root/classes/strategy/DeliveryStrategy.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m[inv]     ${OUT}/jvm/scala-3.10.1/root/classes/strategy/NovaPoshta.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m[inv]     ${OUT}/jvm/scala-3.10.1/root/classes/strategy/PaymentStrategyBenchmark.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m[inv]     ${OUT}/jvm/scala-3.10.1/root/classes/strategy/PaymentStrategyFunc$package$.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m[inv]     ${OUT}/jvm/scala-3.10.1/root/classes/strategy/PaymentStrategyFunc$package.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m[inv]     ${OUT}/jvm/scala-3.10.1/root/classes/strategy/PaymentStrategyOOP$package$.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m[inv]     ${OUT}/jvm/scala-3.10.1/root/classes/strategy/PaymentStrategyOOP$package.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m[inv]     ${OUT}/jvm/scala-3.10.1/root/classes/strategy/Ukrposhta.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m[inv]     ${OUT}/jvm/scala-3.10.1/root/classes/strategy/strategyFunctional.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m[inv]     ${OUT}/jvm/scala-3.10.1/root/classes/strategy/strategyOOP.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m[inv]   directly invalidated classes:[0m
+[0m[[0m[0mdebug[0m] [0m[0m[inv]     strategy.DeliveryCalculator[0m
+[0m[[0m[0mdebug[0m] [0m[0m[inv]     strategy.DeliveryStrategy[0m
+[0m[[0m[0mdebug[0m] [0m[0m[inv]     strategy.NovaPoshta[0m
+[0m[[0m[0mdebug[0m] [0m[0m[inv]     strategy.PaymentStrategyFunc$package[0m
+[0m[[0m[0mdebug[0m] [0m[0m[inv]     strategy.PaymentStrategyOOP$package[0m
+[0m[[0m[0mdebug[0m] [0m[0m[inv]     strategy.Ukrposhta[0m
+[0m[[0m[0mdebug[0m] [0m[0m[inv]     strategy.strategyFunctional[0m
+[0m[[0m[0mdebug[0m] [0m[0m[inv]     strategy.strategyOOP[0m
+[0m[[0m[0mdebug[0m] [0m[0m[inv]   sources invalidated by products:[0m
+[0m[[0m[0mdebug[0m] [0m[0m[inv]     ${BASE}/src/main/scala/FactoryMethod/FactoryMethodBenchmark.scala[0m
+[0m[[0m[0mdebug[0m] [0m[0m[inv]     ${BASE}/src/main/scala/FactoryMethod/FactoryMethodFunc.scala[0m
+[0m[[0m[0mdebug[0m] [0m[0m[inv]     ${BASE}/src/main/scala/FactoryMethod/FactoryMethodOOP.scala[0m
+[0m[[0m[0mdebug[0m] [0m[0m[inv]     ${BASE}/src/main/scala/PaymentStrategy/PaymentStrategyBenchmark.scala[0m
+[0m[[0m[0mdebug[0m] [0m[0m[inv]     ${BASE}/src/main/scala/PaymentStrategy/PaymentStrategyFunc.scala[0m
+[0m[[0m[0mdebug[0m] [0m[0m[inv]     ${BASE}/src/main/scala/PaymentStrategy/PaymentStrategyOOP.scala[0m
+[0m[[0m[0mdebug[0m] [0m[0m[root] [inv] Initial invalidation outcome[0m
+[0m[[0m[0mdebug[0m] [0m[0m[inv]   classes:[0m
+[0m[[0m[0mdebug[0m] [0m[0m[inv]     strategy.DeliveryCalculator[0m
+[0m[[0m[0mdebug[0m] [0m[0m[inv]     strategy.DeliveryStrategy[0m
+[0m[[0m[0mdebug[0m] [0m[0m[inv]     strategy.NovaPoshta[0m
+[0m[[0m[0mdebug[0m] [0m[0m[inv]     strategy.PaymentStrategyFunc$package[0m
+[0m[[0m[0mdebug[0m] [0m[0m[inv]     strategy.PaymentStrategyOOP$package[0m
+[0m[[0m[0mdebug[0m] [0m[0m[inv]     strategy.Ukrposhta[0m
+[0m[[0m[0mdebug[0m] [0m[0m[inv]     strategy.strategyFunctional[0m
+[0m[[0m[0mdebug[0m] [0m[0m[inv]     strategy.strategyOOP[0m
+[0m[[0m[0mdebug[0m] [0m[0m[inv]   sources:[0m
+[0m[[0m[0mdebug[0m] [0m[0m[inv]     ${BASE}/src/main/scala/Adapter/AdapterBenchmark.scala[0m
+[0m[[0m[0mdebug[0m] [0m[0m[inv]     ${BASE}/src/main/scala/Adapter/AdapterFunc.scala[0m
+[0m[[0m[0mdebug[0m] [0m[0m[inv]     ${BASE}/src/main/scala/Adapter/AdapterOOP.scala[0m
+[0m[[0m[0mdebug[0m] [0m[0m[inv]     ${BASE}/src/main/scala/FactoryMethod/FactoryMethodBenchmark.scala[0m
+[0m[[0m[0mdebug[0m] [0m[0m[inv]     ${BASE}/src/main/scala/FactoryMethod/FactoryMethodFunc.scala[0m
+[0m[[0m[0mdebug[0m] [0m[0m[inv]     ${BASE}/src/main/scala/FactoryMethod/FactoryMethodOOP.scala[0m
+[0m[[0m[0mdebug[0m] [0m[0m[inv]     ${BASE}/src/main/scala/PaymentStrategy/PaymentStrategyBenchmark.scala[0m
+[0m[[0m[0mdebug[0m] [0m[0m[inv]     ${BASE}/src/main/scala/PaymentStrategy/PaymentStrategyFunc.scala[0m
+[0m[[0m[0mdebug[0m] [0m[0m[inv]     ${BASE}/src/main/scala/PaymentStrategy/PaymentStrategyOOP.scala[0m
+[0m[[0m[0mdebug[0m] [0m[0m[root] [inv] Recompiling all sources: number of invalidated sources > 50.0 percent of all sources[0m
+[0m[[0m[0mdebug[0m] [0m[0m[root] [inv] Cycle 1[0m
+[0m[[0m[0mdebug[0m] [0m[0m[inv]   invalidated classes:[0m
+[0m[[0m[0mdebug[0m] [0m[0m[inv]     strategy.DeliveryCalculator[0m
+[0m[[0m[0mdebug[0m] [0m[0m[inv]     strategy.DeliveryStrategy[0m
+[0m[[0m[0mdebug[0m] [0m[0m[inv]     strategy.NovaPoshta[0m
+[0m[[0m[0mdebug[0m] [0m[0m[inv]     strategy.PaymentStrategyFunc$package[0m
+[0m[[0m[0mdebug[0m] [0m[0m[inv]     strategy.PaymentStrategyOOP$package[0m
+[0m[[0m[0mdebug[0m] [0m[0m[inv]     strategy.Ukrposhta[0m
+[0m[[0m[0mdebug[0m] [0m[0m[inv]     strategy.strategyFunctional[0m
+[0m[[0m[0mdebug[0m] [0m[0m[inv]     strategy.strategyOOP[0m
+[0m[[0m[0mdebug[0m] [0m[0m[inv]   initially changed sources:[0m
+[0m[[0m[0mdebug[0m] [0m[0m[inv]     ${BASE}/src/main/scala/Adapter/AdapterBenchmark.scala[0m
+[0m[[0m[0mdebug[0m] [0m[0m[inv]     ${BASE}/src/main/scala/Adapter/AdapterFunc.scala[0m
+[0m[[0m[0mdebug[0m] [0m[0m[inv]     ${BASE}/src/main/scala/Adapter/AdapterOOP.scala[0m
+[0m[[0m[0mdebug[0m] [0m[0m[inv]     ${BASE}/src/main/scala/FactoryMethod/FactoryMethodBenchmark.scala[0m
+[0m[[0m[0mdebug[0m] [0m[0m[inv]     ${BASE}/src/main/scala/FactoryMethod/FactoryMethodFunc.scala[0m
+[0m[[0m[0mdebug[0m] [0m[0m[inv]     ${BASE}/src/main/scala/FactoryMethod/FactoryMethodOOP.scala[0m
+[0m[[0m[0mdebug[0m] [0m[0m[inv]     ${BASE}/src/main/scala/PaymentStrategy/PaymentStrategyBenchmark.scala[0m
+[0m[[0m[0mdebug[0m] [0m[0m[inv]     ${BASE}/src/main/scala/PaymentStrategy/PaymentStrategyFunc.scala[0m
+[0m[[0m[0mdebug[0m] [0m[0m[inv]     ${BASE}/src/main/scala/PaymentStrategy/PaymentStrategyOOP.scala[0m
+[0m[[0m[0mdebug[0m] [0m[0m[inv]   sources selected for recompilation:[0m
+[0m[[0m[0mdebug[0m] [0m[0m[inv]     ${BASE}/src/main/scala/Adapter/AdapterBenchmark.scala[0m
+[0m[[0m[0mdebug[0m] [0m[0m[inv]     ${BASE}/src/main/scala/Adapter/AdapterFunc.scala[0m
+[0m[[0m[0mdebug[0m] [0m[0m[inv]     ${BASE}/src/main/scala/Adapter/AdapterOOP.scala[0m
+[0m[[0m[0mdebug[0m] [0m[0m[inv]     ${BASE}/src/main/scala/FactoryMethod/FactoryMethodBenchmark.scala[0m
+[0m[[0m[0mdebug[0m] [0m[0m[inv]     ${BASE}/src/main/scala/FactoryMethod/FactoryMethodFunc.scala[0m
+[0m[[0m[0mdebug[0m] [0m[0m[inv]     ${BASE}/src/main/scala/FactoryMethod/FactoryMethodOOP.scala[0m
+[0m[[0m[0mdebug[0m] [0m[0m[inv]     ${BASE}/src/main/scala/PaymentStrategy/PaymentStrategyBenchmark.scala[0m
+[0m[[0m[0mdebug[0m] [0m[0m[inv]     ${BASE}/src/main/scala/PaymentStrategy/PaymentStrategyFunc.scala[0m
+[0m[[0m[0mdebug[0m] [0m[0m[inv]     ${BASE}/src/main/scala/PaymentStrategy/PaymentStrategyOOP.scala[0m
+[0m[[0m[0minfo[0m] [0m[0m[root] compiling 9 Scala sources to D:\Univer\4-curse\1-semestr\Proecting\reseageProject\FactoryMethod\target\out\jvm\scala-3.10.1\root\classes ...[0m
+[0m[[0m[0mdebug[0m] [0m[0m[root] Returning already retrieved and compiled bridge: C:\Users\user\AppData\Local\Coursier\Cache\v1\https\repo1.maven.org\maven2\org\scala-lang\scala3-sbt-bridge\3.10.1\scala3-sbt-bridge-3.10.1.jar.[0m
+[0m[[0m[0mdebug[0m] [0m[0m[root] [zinc] Running cached compiler 68c8cd36 for Scala Compiler version 3.10.1[0m
+[0m[[0m[0mdebug[0m] [0m[0m[root] [zinc] The Scala compiler is invoked with:[0m
+[0m[[0m[0mdebug[0m] [0m[0m	-classpath[0m
+[0m[[0m[0mdebug[0m] [0m[0m	D:\Univer\4-curse\1-semestr\Proecting\reseageProject\FactoryMethod\target\out\jvm\scala-3.10.1\root\classes;C:\Users\user\AppData\Local\Coursier\Cache\v1\https\repo1.maven.org\maven2\org\scala-lang\scala3-library_3\3.10.1\scala3-library_3-3.10.1.jar;C:\Users\user\AppData\Local\Coursier\Cache\v1\https\repo1.maven.org\maven2\org\openjdk\jmh\jmh-core\1.37\jmh-core-1.37.jar;C:\Users\user\AppData\Local\Coursier\Cache\v1\https\repo1.maven.org\maven2\org\openjdk\jmh\jmh-generator-bytecode\1.37\jmh-generator-bytecode-1.37.jar;C:\Users\user\AppData\Local\Coursier\Cache\v1\https\repo1.maven.org\maven2\org\openjdk\jmh\jmh-generator-reflection\1.37\jmh-generator-reflection-1.37.jar;C:\Users\user\AppData\Local\Coursier\Cache\v1\https\repo1.maven.org\maven2\org\scala-lang\scala-library\3.10.1\scala-library-3.10.1.jar;C:\Users\user\AppData\Local\Coursier\Cache\v1\https\repo1.maven.org\maven2\net\sf\jopt-simple\jopt-simple\5.0.4\jopt-simple-5.0.4.jar;C:\Users\user\AppData\Local\Coursier\Cache\v1\https\repo1.maven.org\maven2\org\apache\commons\commons-math3\3.6.1\commons-math3-3.6.1.jar;C:\Users\user\AppData\Local\Coursier\Cache\v1\https\repo1.maven.org\maven2\org\openjdk\jmh\jmh-generator-asm\1.37\jmh-generator-asm-1.37.jar;C:\Users\user\AppData\Local\Coursier\Cache\v1\https\repo1.maven.org\maven2\org\ow2\asm\asm\9.0\asm-9.0.jar[0m
+[0m[[0m[0mdebug[0m] [0m[0m[root] Scala compilation took 2.8621584 s[0m
+[0m[[0m[0mdebug[0m] [0m[0m[root] done compiling[0m
+[0m[[0m[0mdebug[0m] [0m[0m[root] [inv] Cycle 1 outcome[0m
+[0m[[0m[0mdebug[0m] [0m[0m[inv]   full compilation complete[0m
+[0m[[0m[0mdebug[0m] [0m[0mwrote ${OUT}/jvm/scala-3.10.1/root/classes[0m

@@ -1,0 +1,6 @@
+JMH S 24 adapter.AdapterBenchmark S 66 adapter.jmh_generated.AdapterBenchmark_benchmarkFunctional_jmhTest S 19 benchmarkFunctional S 11 AverageTime E A 1 1 1 E I 1 5 E E I 1 8 E E I 1 2 E E E E E E U 11 NANOSECONDS E E 
+JMH S 24 adapter.AdapterBenchmark S 59 adapter.jmh_generated.AdapterBenchmark_benchmarkOOP_jmhTest S 12 benchmarkOOP S 11 AverageTime E A 1 1 1 E I 1 5 E E I 1 8 E E I 1 2 E E E E E E U 11 NANOSECONDS E E 
+JMH S 36 factorymethod.FactoryMethodBenchmark S 78 factorymethod.jmh_generated.FactoryMethodBenchmark_benchmarkFunctional_jmhTest S 19 benchmarkFunctional S 11 AverageTime E A 1 1 1 E I 1 5 E E I 1 8 E E I 1 2 E E E E E E U 11 NANOSECONDS E E 
+JMH S 36 factorymethod.FactoryMethodBenchmark S 71 factorymethod.jmh_generated.FactoryMethodBenchmark_benchmarkOOP_jmhTest S 12 benchmarkOOP S 11 AverageTime E A 1 1 1 E I 1 5 E E I 1 8 E E I 1 2 E E E E E E U 11 NANOSECONDS E E 
+JMH S 33 strategy.PaymentStrategyBenchmark S 75 strategy.jmh_generated.PaymentStrategyBenchmark_benchmarkFunctional_jmhTest S 19 benchmarkFunctional S 11 AverageTime E A 1 1 1 E I 1 5 E E I 1 8 E E I 1 2 E E E E E E U 11 NANOSECONDS E E 
+JMH S 33 strategy.PaymentStrategyBenchmark S 68 strategy.jmh_generated.PaymentStrategyBenchmark_benchmarkOOP_jmhTest S 12 benchmarkOOP S 11 AverageTime E A 1 1 1 E I 1 5 E E I 1 8 E E I 1 2 E E E E E E U 11 NANOSECONDS E E 
